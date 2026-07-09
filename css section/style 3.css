@@ -1,92 +1,113 @@
+/* Reset Style */
+
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Arial, Helvetica, sans-serif;
 }
+
+/* Global Style */
 
 body{
-    background:#e2dede;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#ffffff;
 }
 
-.container{
-    width:1100px;
-    margin:60px auto;
-    font-size:0;
-}
-
-.tabs{
-    width:130px;
-    display:inline-block;
-    vertical-align:top;
-}
-
-.tab{
-    width:130px;
-    height:120px;
-    line-height:120px;
-    text-align:center;
-    background:#394147;
-    color:#fff;
-    font-size:22px;
-    border-bottom:1px solid #666;
-}
-
-.active{
-    background:#ff8c34;
-}
-
-.content{
-    width:930px;
-    display:inline-block;
-    vertical-align:top;
-    margin-left:40px;
-    font-size:16px;
-}
-
-.text{
-    width:520px;
-    display:inline-block;
-    vertical-align:top;
-}
-
-.text h1{
-    font-size:40px;
-    color:#333;
-    margin-bottom:30px;
-}
-
-.text p{
-    color:#888;
-    font-size:19px;
-    line-height:33px;
-    margin-bottom:25px;
-}
-
-.text a{
-    display:inline-block;
-    background:#ff8c34;
-    color:#fff;
-    text-decoration:none;
-    padding:15px 40px;
-    font-size:20px;
-}
-
-.image{
-    width:300px;
-    display:inline-block;
-    vertical-align:top;
-    margin-left:60px;
-
-    -webkit-box-reflect:below 3px
-    linear-gradient(
-    to bottom,
-    rgba(0,0,0,0) 35%,
-    rgba(255,255,255,.25) 65%,
-    rgba(255,255,255,.95) 100%);
-}
-
-.image img{
+.pricing{
     width:100%;
-    display:block;
+    text-align:center;
+    padding:60px 0;
+}
+
+.pricing h1{
+    font-size:38px;
+    color:#333;
+    font-weight:500;
+}
+
+.line{
+    width:60px;
+    height:3px;
+    background:#f47c20;
+    margin:20px auto;
+}
+
+.desc{
+    color:#999;
+    margin-bottom:50px;
+}
+
+.card{
+    width:28%;
+    display:inline-block;
+    vertical-align:bottom;   
+    margin:0 15px;
+    border:1px solid #e5e5e5;
+    background:#fff;
+}
+.card ul{
+    min-height:360px;
+}
+.card ul li{
+    border-top:1px solid #ececec;
+    padding:18px;
+    color:#777;
+    font-size:14px;
+}
+.head{
+    background:#2d2d2d;
+    color:#fff;
+    padding:20px;
+    border-bottom:1px solid #555;
+}
+
+.price{
+    background:#2d2d2d;
+    color:#fff;
+    padding:25px 0;
+}
+
+.dollar{
+    font-size:35px;
+    vertical-align:bottom;
+}
+
+.number{
+    font-size:75px;
+    font-weight:bold;
+}
+
+.price p{
+    color:#cfcfcf;
+    margin-top:10px;
+    font-style:italic;
+}
+
+.popular{
+    background:#f47c20;
+    color:#fff;
+    padding:12px;
+    font-size:15px;
+    font-weight:bold;
+}
+
+ul{
+    list-style:none;
+}
+
+ul li{
+    border-top:1px solid #ececec;
+    padding:18px;
+    color:#777;
+    font-size:14px;
+}
+
+/* Custom Style */
+
+.card:not(.middle) .price{
+    border-bottom:4px solid #f47c20;
+}
+
+.middle{
+    margin-top:-20px;
 }
